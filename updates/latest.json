@@ -1,22 +1,22 @@
 {
  "apps": {
   "android-0.55.0": {
-   "version": "0.55.2",
-   "file": "update-0.55.2-for-android-0.55.0.pck",
-   "sha256": "45a438139e0d26c4f0eae501db6f1b6551d7342f6921eb7debc982810d97060b",
-   "signature": "hzXLkj4be/Ils8qhzYn52EZuXIsnEwLHSMzotk1LapJ+v8AlzdnXnc8NiwtV6Is0ux9r5rBvAnmOeaEimbvX4rM+GhIPWIkTp/JGMZBBqt0Z3NsWlfd5K1jtsF8ZqXKo79wK5sMZtidMeI3ikVgtJDDZRvK8MYuBzfz/bRNgreIZqKSJ4AjNXRE0wyYMWjpPo9aoSfPWqXm6eE8j+LMarNz6MTjj5WVOmMAIRQfR1bkRR75w3IyCTcLu106cMM9VZ2RVQA2vVoOmgZYqcfO1QPTSoMcDl+ZCaAajETu89IxWbWvDyOod9daYSWD67xFnof/rnYRwck2s4MyrSJNe3hROP20OSrDk//T/2tNOetYSqUgxQME5yg/qM0cg33y9borxby65isA3o8t8aUraqZr2hK0Hal0RVZf5JYjf7UsAeHn0yTHR8qFZG5lfBcbwFUxTN0HJKg06DYN8k1U/SMN+c2Iwa9cLaOJv31n6i2IoyuGEx+zKeHUPiNPmhPXu"
+   "version": "0.55.3",
+   "file": "update-0.55.3-for-android-0.55.0.pck",
+   "sha256": "0518879b8b682cf3562cd5058bacfaaa797b56f2996e09bd4ccb3dd683f1ad14",
+   "signature": "FF9GcW5XQn2aF65p2Ycee6vefYZag4YcAt9t3hUJsO4rBBaAikyzTXBxdm118dhEYSIdu5e44OFGZATfW7Qg6wjnenmXAR09E5cbPxxIFzScyF3QVlGjpL80mFdHwWnlcMDS+mgJGxEjlkQKf/hBSdNWB9Qkz1+eKbapFzVH333QWe/7AqdSdvYCRkVbyLrhRZOjCZmdUSJh7Tol/5sY0I0qBTlTdTZpzommuP/q0FORASChZJz6ycbCIGFUkDwfa/d4D2MHIeGM1RtKf6s4fpFj2ybO+k/mO33oTA619jBsx/2YrHU17ikmDHMm2Z/bFomNsCJWzHSG5jiLqZ+dK4CKlNH0TjuML8Y2YAtPdIm2jA7jqIdTI15Lrf8CbBUz09S6MU9D0ZZnjBT6adtdd52cSih/hcAH9N6pERLAXHmilC0wJB/Wxs5ZkTUReyndwXK3OcZpqHZ+tvJg+REHmnwWeALIq6OlmNl4/3dwiCE7x5t+mAp5C9WbbTRHkiUX"
   },
   "windows-0.55.0": {
-   "version": "0.55.2",
-   "file": "update-0.55.2-for-windows-0.55.0.pck",
-   "sha256": "45a438139e0d26c4f0eae501db6f1b6551d7342f6921eb7debc982810d97060b",
-   "signature": "fl6MOIUBBsMHUczG/XdHyKTuOhDeqitDcFhIRXvQ4W9acb7bKVv4Ok1N64mPqemOcfFhLIp7jDPhZxAsG/2QKd1KithvvbQn0UoRBl1cn80dtVxBfHCEevMsbU4jdqIMBpgsB3I8HspB1+iLoLLgqW5Xfr/yFun9b5Gc8mYryXojUnQ7/SCLPExJijcc4HqztcGhuScRkSbwUo3GP8yWhCLclRSxsU2XJ1zuVp6XNMni7IiVfu4y+etqbokSiKzydvMMipR5dHxNi5z5uXEZ7Q8YIymFoFZLdMFP/NJ9X9zfSQjhs/v1CkLulwDjplNqHUSEDxoTcJjCSRXA40r2QZ0GVVBQf//aXv2p+NNxd9PRYoDqEtrc2CGStTF9jeP2MqWtjYUAiWgoW2ssb98VoWUz+/LM1WF4tLwT5nFOt7NqMLggQOr+YzM7epaL7vtXdH71BTtzJQqOaQpDNfrC0VSAWQi0PI6qcYrkiYNmy2bqbRHD/X7PFGJORhc4f1Xt"
+   "version": "0.55.3",
+   "file": "update-0.55.3-for-windows-0.55.0.pck",
+   "sha256": "0518879b8b682cf3562cd5058bacfaaa797b56f2996e09bd4ccb3dd683f1ad14",
+   "signature": "CQn0PsOKx6Eym38DWYrMkSl4rRXm+2HlthR7wkCx6QxrvBlHhHu1hW6aUX/Niqj2Q2OiDpS6bk/m+HNv1ETatcLaDL7i944n0j3c+mlVZC8GpJM6Htgq41fqdOIzzOMttX+9Haoc9KxU2Q9ci+nuk+faC9Dltffn2Ozgdti5rqchRMXmCWJ0Ks71BlljYT3n3TrR4MPe7ILLQhlhudISdB+RWDZJex+1S0DLswTsRy8wYXkQpUo3gPXnFiY3nuGGNfNmu/CqcSg2GZ5NihPgciKgwYY7O9cdjz4PnqXBRtSad+oHg9dH5kmjmVIxOlS3cHoMwBHyUrZ5lcxZ8m8DXYrsn2gmUB0vv56wsucYGSAXItmR+FO9YNa11+UR84OtBdsISt01W5y9z2REydDT7t0qry+e+kqs/1oUU42q/VaSJsQrFBhFuomxCxftGtlUpSvFHWHUGGxGECnS0QfHnHqLfnEonOJf/ZFL51TxtYXuoj3kG7YJ6NruThkGn0nv"
   },
   "linux-0.55.0": {
-   "version": "0.55.2",
-   "file": "update-0.55.2-for-linux-0.55.0.pck",
-   "sha256": "45a438139e0d26c4f0eae501db6f1b6551d7342f6921eb7debc982810d97060b",
-   "signature": "PMuogQKrbVFfccW+lS8u91dsY4/rG600H77gYncHljNtolX/qoFjvB/FhD3Th1WzTczk6sVI0CRJxMu6Lf8PVIayYxCPdlp7uNKGS8PC5F+dXE2lZBJp/nR0+JSt7TRn9geIa+AXWMNfO61vcMfEGMlWN1/TrfjS3AiUU7Ykdab3Cj9daAIOwwO6Ern1In172Xqz+zlLfcmT+p0j5ylbk6mmhrq/WXfGwt4qVvZ2J7hMrdPOpGhrwQLn7STpO/36rIEJrz9K4PN96wAOxcSCiguW5Xs4nqvqGkBcZZB0LjrJ7iAK3fJdar9t+c+ZoxFqiFdwbX+tnAA7hGLGmyocZRp5x6ksKMAkwesc4qlHTB9RDWP9beaucayhr8TlLwpWGjQJ13HgSOd6V96w/MKOK3m6+X1AIxvlrqhUWd0SRz16E5R3YlSbeRZOnoz9W1w6zFyjCKxQr5cwe4rIleFR6Q6qXSYLEt9cFFodcLz1Ozjrh/aFsThTxvVVesha+b8s"
+   "version": "0.55.3",
+   "file": "update-0.55.3-for-linux-0.55.0.pck",
+   "sha256": "0518879b8b682cf3562cd5058bacfaaa797b56f2996e09bd4ccb3dd683f1ad14",
+   "signature": "hl+aTtAFa5xind/aITnIie1i2dSCkWaPCSfFHNCejYunY9HC3R5ba/0HlT4Y66N+x63nncQAZmu3wlul230dG2ocKGm3cPydQKaYurzD26peXXSglHEmdbZjS8UchbRF9sjTzRMItf3qIIygzkMyt2h1M4TTdCxIwmfxlhM5wlnuw8INxJVFG5649l+QoOFAwHL2exvjMj7XmJsb1XcBIKH0KJuj/TYnK8Xs2bhfDtRNk8anWYBdNBQQHhQdt+lBPCSwr0ENzHc0G2owUM//j4r15ehv8Plx5MEBLdi4aP8aFYGeDTdOCuEd9Hh+hZsx6z1jNYBhZOdqfqOsjzZRbNqUZ2jJBTM3gmmKILTp9CM1HpDHmoyRoSIRaiJdgScAjqsYZVquhoiWyx3hFguwIZ+1hzBrKIEtRhX363TmlqBtl3nJvglHr8n480VruTKr4U4mAmn5zKFJDBx/eU1x0Fknapz2EJ1acliyL27m0vIJTiaLiKWG1Gz8+vssvAxg"
   }
  }
 }
